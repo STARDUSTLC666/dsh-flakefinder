@@ -2,9 +2,9 @@
 
 # FlakeFinder
 
-> **Turn intermittent test failures into quantified, diagnosable, traceable evidence.**
+> **Find out how often an intermittent test fails and what those failures have in common.**
 
-Flaky test investigation plugin for DeepSeek Harness (`>=0.2.2-rc.3`) supporting Vitest, Jest, pytest, and `node:test` with root-cause heuristics and approval-gated quarantine tracking.
+Repeat selected Vitest, Jest, pytest or `node:test` tests in DeepSeek Harness. Compare failure rates, grouped errors and past runs to guide your investigation. Changes to the quarantine list require approval. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/dsh-flakefinder)](https://www.npmjs.com/package/dsh-flakefinder) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-flakefinder-downloads.svg)](https://www.npmjs.com/package/dsh-flakefinder) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-flakefinder-total-downloads.svg)](https://www.npmjs.com/package/dsh-flakefinder)
 

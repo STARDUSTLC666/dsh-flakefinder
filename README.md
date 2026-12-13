@@ -2,9 +2,9 @@
 
 # FlakeFinder
 
-> **把“本地能过、CI 偶发飘红”的测试，变成可量化、可追踪、可根治的证据。**
+> **同一条测试有时通过、有时失败？先看看它多久失败一次。**
 
-DeepSeek Harness（`>=0.2.2-rc.3`）偶发测试诊断插件：支持 Vitest、Jest、pytest 与 `node:test` 多轮复跑、根因模式画像与受宿主审批保护的隔离清单管理。
+在 DeepSeek Harness 中选择测试，用 Vitest、Jest、pytest 或 `node:test` 反复运行。对照失败频率、相似报错和历史记录，判断下一步查哪里。修改隔离清单前需要审批。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/dsh-flakefinder)](https://www.npmjs.com/package/dsh-flakefinder) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-flakefinder-downloads.svg)](https://www.npmjs.com/package/dsh-flakefinder) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-flakefinder-total-downloads.svg)](https://www.npmjs.com/package/dsh-flakefinder)
 
